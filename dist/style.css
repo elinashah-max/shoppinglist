@@ -37,3 +37,19 @@
 .more-row:has(button:not([hidden])){margin-top:26px}
 .catalog-placeholder{display:grid!important;place-items:center;text-align:center;padding:48px 14px 28px;color:var(--wine);font:600 clamp(20px,2.5vw,35px)/1.1 'Playfair Display',Georgia,serif;background:linear-gradient(145deg,#fae8ed,#edcbd7)}
 .card:nth-child(3n) .catalog-placeholder{background:linear-gradient(145deg,#f9eee4,#ecd7c5)}
+
+:root { --ink:#23362c; --muted:#486053; --wine:#285940; --line:#d6e1d7; --paper:#fcfaf3; --pink:#e9eee2; }
+.disclaimer { margin:0; padding:10px 16px; background:#23362c; color:white; text-align:center; font-size:14px; line-height:1.45; }
+header { background:var(--paper); }
+.hero { background:radial-gradient(ellipse at 86% 18%,#d4e1d0,transparent 62%),#edf0e4; }
+.social-strip { background:var(--pink); }
+.outline { border-color:#789281; }
+.primary:hover { background:#204b35; }
+.social-actions { flex-wrap:wrap; }
+.card-media, .card:nth-child(even) .card-media { aspect-ratio:4/3; }
+[hidden] { display:none !important; }
+@media(max-width:620px) {
+  .bar { height:auto; min-height:62px; flex-wrap:wrap; column-gap:10px; }
+  .bar .logo { font-size:22px; }
+  .intro h1 { font-size:clamp(42px,12vw,57px); }
+}
